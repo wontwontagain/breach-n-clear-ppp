@@ -1,2 +1,1 @@
-# breach-n-clear-ppp
-script for roblox ig
+paste loadstring(HttpGet:(""))() in your executor
